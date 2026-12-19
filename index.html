@@ -1,130 +1,413 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet"  href="css/style.css">
-    <title>Ruth Teshome | Portfolio</title>
-    <link rel="icon" type="image/png" href="images/favicon.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruta Teshome — Computer Science Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
 </head>
-
 <body>
-    
-    <header id="header">
-        <div>
-            <img src="images/logo.png" class="logo" alt="Ruth Teshome's Logo">
-            <h1>My Portfolio</h1>
-            <nav class="navbar">
-                <ul>
-                    <li><a href="index.html"> Landing Page</a></li>
-                    <li><a href="project.html"><span class="arrow">-> </span> Project Page</a></li>
-                </ul> 
-            </nav>
-        </div>
-    </header>
 
-    <main class="main">
-        <section id="hero" class="hero">
-            <div>
-                <h2>Hi, my name is Ruth Teshome!</h2>
-                <h2>I am looking for an internship.</h2>
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">RT</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- decorative jellyfish -->
+    <svg class="critter float-a" style="top:14%; right:6%; width:70px;" viewBox="0 0 80 90" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="40" cy="34" rx="30" ry="24" fill="#F0C6D2" stroke="#C1487A" stroke-width="2"/>
+      <path d="M14 32 C 14 20, 26 8, 40 8 C 54 8, 66 20, 66 32" fill="none" stroke="#C1487A" stroke-width="2"/>
+      <circle cx="30" cy="32" r="3" fill="#A23A66"/>
+      <circle cx="50" cy="32" r="3" fill="#A23A66"/>
+      <path d="M18 52 Q 14 64, 20 76" stroke="#F0C6D2" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M30 56 Q 26 70, 32 82" stroke="#F0C6D2" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M42 57 Q 42 71, 42 83" stroke="#F0C6D2" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M54 56 Q 58 70, 52 82" stroke="#F0C6D2" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M64 52 Q 68 64, 62 76" stroke="#F0C6D2" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Computer Science · Cybersecurity Concentration</span>
+        <h1 id="decodeName">Ruta Teshome</h1>
+        <p class="lede">I am a computer science student and undergraduate researcher interested in building secure, user-centered software. Currently studying at UNC Charlotte.</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <!-- Place your resume PDF in files/Ruta_Teshome_Resume.pdf, or update this path. -->
+          <a href="files/Ruta_Teshome_Resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <div class="rotor-ring r1"></div>
+        <div class="rotor-ring r2"></div>
+        <div class="photo-frame">
+          <!-- Replace the div below with: <img src="images/profile.jpg" alt="Ruta Teshome"> -->
+          <img src="images/profile.png" alt="Ruta Teshome">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <!-- decorative stingray -->
+    <svg class="critter float-b" style="bottom:8%; right:4%; width:100px;" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
+      <path d="M60 10 C 90 20, 112 40, 108 50 C 104 60, 84 58, 60 66 C 36 58, 16 60, 12 50 C 8 40, 30 20, 60 10 Z" fill="#DCEAEA" stroke="#6FA8AE" stroke-width="2"/>
+      <path d="M60 62 Q 66 78, 58 88" stroke="#6FA8AE" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <circle cx="50" cy="34" r="2.5" fill="#2E2B4E"/>
+      <circle cx="70" cy="34" r="2.5" fill="#2E2B4E"/>
+    </svg>
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="reveal">
+          <span class="eyebrow">About</span>
+          <h2>Building secure, thoughtful technology</h2>
+        </div>
+        <div class="reveal">
+          <p>I'm a Computer Science student at the University of North Carolina at Charlotte, concentrating in Cybersecurity and expecting to graduate in May 2027. My interests span software engineering, cybersecurity, and artificial intelligence, with a focus on developing secure and user-centered technology.</p>
+          <p>Through academic projects and undergraduate research, I have gained hands-on experience in frontend and backend development, network security, and collaborative problem-solving. Beyond my technical interests, I value leadership, continuous learning, and taking initiative to proactively address challenges and identify opportunities for improvement. My involvement with Girls Who Code and the ALIGN research project has strengthened my ability to communicate, collaborate, and contribute to meaningful projects.</p>
+          <div class="stat-row">
+            <div class="stat"><span class="num">3.8</span><span class="label">GPA</span></div>
+            <div class="stat"><span class="num">2027</span><span class="label">Expected Grad</span></div>
+            <div class="stat"><span class="num">Cyber</span><span class="label">Concentration</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT GALLERY -->
+  <section id="projects">
+    <!-- decorative turtle -->
+    <svg class="critter float-c" style="top:6%; left:3%; width:80px;" viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="50" cy="46" rx="34" ry="26" fill="#F0C6D2" stroke="#C1487A" stroke-width="2"/>
+      <path d="M50 22 L64 40 L50 52 L36 40 Z" fill="none" stroke="#C1487A" stroke-width="1.5"/>
+      <path d="M28 46 L50 34 L72 46" fill="none" stroke="#C1487A" stroke-width="1.5"/>
+      <path d="M28 46 L50 58 L72 46" fill="none" stroke="#C1487A" stroke-width="1.5"/>
+      <circle cx="82" cy="40" r="9" fill="#F0C6D2" stroke="#C1487A" stroke-width="2"/>
+      <circle cx="86" cy="37" r="1.5" fill="#A23A66"/>
+      <path d="M22 30 Q 10 26, 8 34" stroke="#C1487A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M22 62 Q 10 66, 8 58" stroke="#C1487A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M60 68 Q 56 80, 46 78" stroke="#C1487A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Selected Work</span>
+        <h2>Projects</h2>
+      </div>
+
+      <div class="project-filters reveal" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+        <button type="button" class="filter-btn" data-filter="security" aria-pressed="false">Cybersecurity</button>
+        <button type="button" class="filter-btn" data-filter="software" aria-pressed="false">Software</button>
+      </div>
+
+      <div class="project-grid reveal">
+        <article class="project-card" data-category="software security">
+          <div class="project-media">
+            <img src="images/enigma.jpg" alt="Enigma Machine Simulator screenshot" loading="lazy">
+          </div>
+          <div class="project-card-body">
+            <h3>Enigma Machine Simulator</h3>
+            <div class="proj-tags"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Cryptography</span></div>
+            <p class="proj-desc">A GUI simulator built with object-oriented design, implementing rotor-based substitution ciphers with historically accurate encryption and decryption.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/rteshome-clt/enigma-machine-simulator" target="_blank" rel="noopener">GitHub Profile <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
             </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="web security software">
+          <div class="project-media">
+            <img src="images/onlinebidding.png"/>
+          </div>
+          <div class="project-card-body">
+            <h3>Online Bidding API</h3>
+            <div class="proj-tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag">JWT</span><span class="tag">Swagger</span></div>
+            <p class="proj-desc">A RESTful auction API supporting user authentication, listings, bidding, and watchlists. Includes role-based access, bid validation, and a transactional auction-closing workflow that accepts the highest bid.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/rteshome-clt" target="_blank" rel="noopener">GitHub Profile <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="web security software">
+          <div class="project-media">
+            <div class="code-panel">
+              <div class="code-panel-bar"><span></span><span></span><span></span></div>
+              <pre class="code-panel-body">POST   <span class="path">/api/auth/signup</span>
+POST   <span class="path">/api/auth/login</span>
+GET · POST <span class="path">/trips</span>
+PUT · DELETE <span class="path">/trips/{id}</span>
+GET · POST <span class="path">/destinations</span>
+GET · POST <span class="path">/activities</span></pre>
+            </div>
+          </div>
+          <div class="project-card-body">
+            <h3>Travel Planner API</h3>
+            <div class="proj-tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span><span class="tag">JWT</span><span class="tag">Swagger</span></div>
+            <p class="proj-desc">A RESTful API for managing trips, destinations, and activities, with input validation, protected routes, role-based access control, and interactive API documentation.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/rteshome-clt/travel-planner-api" target="_blank" rel="noopener">GitHub Profile <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="web software">
+          <div class="project-media">
+            <img src="images/blog.png" alt="Home page of the React Blog" loading="lazy">
+          </div>
+          <div class="project-card-body">
+            <h3>React Blog</h3>
+            <div class="proj-tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">CSS</span><span class="tag">Vitest</span></div>
+            <p class="proj-desc">A responsive blogging application built with reusable components, dynamic content rendering, routing, and application state management.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/rteshome-clt/react-blog-app" target="_blank" rel="noopener">GitHub Profile <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-            <a href="#contact" class="cfs">Contact Me</a>
-        </section>
-
-        <div class="about">
-            <section id="about" class="aboutme">
-                <div class="item-wrapper">
-                    <h3 class="heading">About Me</h3>
-                    <div class="item">
-                        <p>
-                        A computer science student with experience in HTML, CSS, JavaScript, Java, Python, and C, 
-                        and hands-on practice building RESTful APIs using Node.js and Express. Proficient with Git/GitHub, 
-                        Linux, and Bash scripting, with a strong foundation in debugging, object-oriented programming, and clean code practices.
-                        </p>
-                    </div>
-                </div>   
-                <div class="item-wrapper">  
-                <h3 class="heading">Non-Technical Skills</h3>
-                    <div class="item">
-                        <ul class="skills-list">
-                            <li>Team Collaboration</li>
-                            <li>Problem-Solving</li>
-                            <li>Time Management</li>
-                            <li>Adaptability</li>
-                            <li>Communication</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-
-            <section id="contact">
-                <h2>Contact Me</h2>
-                <div class="contact">
-                    <p><strong>Email:</strong><a href="mailto:rteshome@charlotte.edu"> rteshome@charlotte.edu</a></p>
-                    <p><strong>Phone:</strong><a href="tel:7041111111">704-111-1111</a></p>
-                </div>
-
-                <form class="form" action="#" method="post">
-                    <div>
-                        <label for="name">Name </label>
-                        <input id="name" name="name" type="text" required minlength="2" maxlength="60">
-                    </div>
-
-                    <div>
-                        <label for="email">Email </label>
-                        <input id="email" name="email" type="email" required>
-                    </div>
-
-                    <div>
-                        <label for="subject">Subject </label>
-                        <input id="subject" name="subject" type="text" required maxlength="80">
-                    </div>
-
-                    <div>
-                        <label for="message">Message </label>
-                        <textarea id="message" name="message" rows="5" required maxlength="500"></textarea>
-                    </div>
-
-                    <button type="submit">Send Message</button>
-                </form>
-            </section>
-       </div>
-    </main>
-
-    <footer class="footer">
-        <div>
-            <h3><svg class="footer-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z"/>
-                </svg> Location</h3>
-            <p>Charlotte, NC</p>
-        </div>
-
-        <div>
-            <h3><svg class="footer-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-            <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
-            </svg> More Contact</h3>
-            <ul>
-                <li><a href="https://github.com/rteshome-clt"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                    </svg>
-                     Github</a></li>
-                <li><a href="https://www.linkedin.com/in/ruth-teshome-265757352"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
-                          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
-                    </svg>
-                     LinkedIn</a></li>
+  <!-- RESEARCH -->
+  <section class="research" id="research">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Academic Research</span>
+        <h2>Research</h2>
+      </div>
+      <div class="research-grid">
+        <article class="research-card reveal">
+          <div class="research-content">
+            <h3>ALIGN — AI Literacy Research</h3>
+            <p class="research-role">Undergraduate Research Assistant · UNC Charlotte</p>
+            <p class="research-date">August 2026 – Present</p>
+            <p>Contributing to the development of a faculty-facing platform that supports the discovery, adoption, modification, and contribution of AI literacy open educational resources.</p>
+            <h4>My contributions</h4>
+            <ul class="feature-list">
+              <li>Designed and implemented frontend components in React for the faculty-facing resource contribution workflow.</li>
+              <li>Developed a multi-step submission process for resource information, metadata, preview, and submission.</li>
+              <li>Contributed to user-centered research through survey and interview design and usability evaluation planning.</li>
+              <li>Served as a point of contact between my team and other research groups, coordinating cross-team communication and integration.</li>
+              <li>Created technical handoff documentation to support future researchers and developers.</li>
             </ul>
-        </div>
+            <div class="proj-tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">UI/UX Design</span><span class="tag">AI Literacy</span><span class="tag">Research</span></div>
+          </div>
+        </article>
+        <article class="research-card reveal">
+          <div class="research-content">
+            <h3>CRA UR2PhD Program</h3>
+            <p class="research-role">Undergraduate Research to PhD · Fall 2026 Cohort</p>
+            <p>Participated in the Computing Research Association's undergraduate research program, developing research skills, collaborating with peers, and learning about graduate study and computing research.</p>
+          </div>
+          <figure class="certificate-figure">
+            <!-- Replace the temporary src with images/ur2phd-certificate.jpg when available. -->
+            <img class="certificate-image" src="data:image/png;base64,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" alt="Temporary placeholder for the UR2PhD certificate" loading="lazy">
+            <figcaption>UR2PhD Certificate</figcaption>
+          </figure>
+        </article>
+      </div>
+    </div>
+  </section>
 
-        <p>&copy; Ruth Teshome's Portfolio</p>
-        <a href="#header"><div class="upper-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up-circle-fill" viewBox="0 0 16 16">
-            <path d="M16 8A8 8 0 1 0 0 8a8 8 0 0 0 16 0m-7.5 3.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707z"/>
-            </svg></div></a>
-    </footer>
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Toolbox</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-group">
+          <h3>Programming Languages</h3>
+          <div class="pill-row">
+            <span class="pill">Java</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">C</span>
+            <span class="pill">C++</span>
+            <span class="pill">Python</span>
+            <span class="pill">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Frameworks &amp; Web Technologies</h3>
+          <div class="pill-row">
+            <span class="pill">React</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">Express.js</span>
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Databases &amp; Authentication</h3>
+          <div class="pill-row">
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">Prisma</span>
+            <span class="pill">JWT</span>
+            <span class="pill">bcrypt</span>
+            <span class="pill">Role-Based Access Control</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Cybersecurity &amp; Networking</h3>
+          <div class="pill-row">
+            <span class="pill">Cryptography</span>
+            <span class="pill">Web Application Security</span>
+            <span class="pill">DNSSEC</span>
+            <span class="pill">TLS/SSL</span>
+            <span class="pill">NFS</span>
+            <span class="pill">Network Administration</span>
+            <span class="pill">Usable Security</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Developer Tools &amp; Platforms</h3>
+          <div class="pill-row">
+            <span class="pill">Git / GitHub</span>
+            <span class="pill">Linux / Unix</span>
+            <span class="pill">Bash</span>
+            <span class="pill">cURL</span>
+            <span class="pill">Postman</span>
+            <span class="pill">Swagger / OpenAPI</span>
+            <span class="pill">Figma</span>
+            <span class="pill">Vitest</span>
+            <span class="pill">Render</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <!-- decorative jellyfish, light variant for dark bg -->
+    <svg class="critter float-a" style="top:10%; left:6%; width:60px;" viewBox="0 0 80 90" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="40" cy="34" rx="30" ry="24" fill="rgba(240,198,210,0.25)" stroke="#F0C6D2" stroke-width="2"/>
+      <path d="M14 32 C 14 20, 26 8, 40 8 C 54 8, 66 20, 66 32" fill="none" stroke="#F0C6D2" stroke-width="2"/>
+      <path d="M18 52 Q 14 64, 20 76" stroke="#F0C6D2" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M42 57 Q 42 71, 42 83" stroke="#F0C6D2" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M64 52 Q 68 64, 62 76" stroke="#F0C6D2" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Get In Touch</span>
+        <h2>Let's build something</h2>
+        <p class="lede">Have a project in mind, an opening on your team, or want to talk about software engineering, cybersecurity, or research? My inbox is open.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a class="btn btn-primary" href="mailto:rteshome@charlotte.edu">Email Me</a>
+        <a class="btn btn-ghost" href="https://github.com/rteshome-clt" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/ruta-teshome" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ruta Teshome. Built with care.</div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Decode / scramble hero name
+  const decodeEl = document.getElementById('decodeName');
+  const finalText = decodeEl.textContent;
+  const glyphs = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ!#%&*?';
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!prefersReduced) {
+    let frame = 0;
+    const totalFrames = 24;
+    const interval = setInterval(() => {
+      frame++;
+      const revealCount = Math.floor((frame / totalFrames) * finalText.length);
+      let out = '';
+      for (let i = 0; i < finalText.length; i++) {
+        if (finalText[i] === ' ') { out += ' '; continue; }
+        if (i < revealCount) { out += finalText[i]; }
+        else { out += glyphs[Math.floor(Math.random() * glyphs.length)]; }
+      }
+      decodeEl.textContent = out;
+      if (frame >= totalFrames) {
+        decodeEl.textContent = finalText;
+        clearInterval(interval);
+      }
+    }, 40);
+  }
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if (prefersReduced) {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  } else {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => observer.observe(el));
+  }
+
+  // Project gallery filters
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const filter = button.dataset.filter;
+      filterButtons.forEach(btn => {
+        btn.classList.toggle('active', btn === button);
+        btn.setAttribute('aria-pressed', String(btn === button));
+      });
+      projectCards.forEach(card => {
+        const categories = card.dataset.category.split(' ');
+        card.hidden = filter !== 'all' && !categories.includes(filter);
+      });
+    });
+  });
+</script>
+
+<!-- Project Image Lightbox -->
+<div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose"
+        aria-label="Close image">&times;</button>
+
+    <img id="lightboxImage" src="" alt="">
+</div>
 
 </body>
 </html>
