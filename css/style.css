@@ -226,40 +226,6 @@
   .stat .label{ font-family:'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--ink-soft); overflow-wrap: anywhere; }
 
   /* ===== PROJECT GALLERY ===== */
-  .project-filters{
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px;
-    margin: 0 0 28px;
-    position: relative;
-    z-index: 2;
-  }
-  .filter-btn{
-    appearance: none;
-    background: transparent;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    color: var(--ink-soft);
-    font-family: inherit;
-    font-size: 0.86rem;
-    font-weight: 500;
-    padding: 10px 20px;
-    cursor: pointer;
-    transition: background var(--transition-med), border-color var(--transition-med), color var(--transition-med);
-  }
-  .filter-btn:hover{
-    background: var(--rose-pale);
-    border-color: var(--rose-soft);
-    color: var(--rose-dark);
-  }
-  .filter-btn.active,
-  .filter-btn[aria-pressed="true"]{
-    background: var(--rose-dark);
-    border-color: var(--rose-dark);
-    color: #fff;
-  }
-
   .project-grid{
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -339,10 +305,11 @@
   }
   .project-links{
     display: flex;
-    flex-wrap: wrap;
-    gap: 10px 20px;
+    flex-direction: row;
+    gap: 24px;
     align-items: center;
     margin-top: auto;
+    flex-wrap: wrap;
   }
   .project-link{
     font-weight: 600;
@@ -403,8 +370,7 @@
   .research{ background: var(--bg-alt); }
   .research-grid{
     display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-    gap: 26px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);    gap: 26px;
     align-items: stretch;
     position: relative;
     z-index: 2;
@@ -448,7 +414,14 @@
     font-size: 0.75rem;
     margin: 0 0 18px;
   }
-  .research-card .proj-tags{ margin-bottom: 0; }
+  .research-card .proj-tags{ 
+    margin-bottom: 0; 
+  }
+  #research .wrap {
+  max-width: 1300px;
+  width: 92%;
+  margin: 0 auto;
+  }
   .certificate-figure{
     margin: 0;
     display: flex;
@@ -459,7 +432,6 @@
     display: block;
     width: 100%;
     height: auto;
-    max-height: 390px;
     object-fit: contain;
     background: #fff;
     border: 1px solid var(--border);
